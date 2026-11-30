@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fahad Al Fahim — Frontend Developer / UI &amp; Interaction</title>
+    <meta
+      name="description"
+      content="Interactive portfolio of Fahad Al Fahim, frontend developer and UI/UX student from Pabna, Bangladesh."
+    />
+    <meta name="theme-color" content="#080909" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets\css\style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#about">Skip to content</a>
+
+    <div id="loader" aria-hidden="true">
+      <div class="ld-name" id="ldName">FAHAD</div>
+      <div class="ld-line"></div>
+      <div class="ld-sub lbl">Digital Portfolio</div>
+    </div>
+    <div class="c-dot" aria-hidden="true"></div>
+    <div class="c-ring" aria-hidden="true"><span>VIEW PROJECT →</span></div>
+    <div id="progress" aria-hidden="true"></div>
+    <canvas id="gl" aria-hidden="true"></canvas>
+
+    <header class="nav" id="nav">
+      <a href="#home" class="logo" aria-label="Fahad Al Fahim, back to top"
+        >FAHAD</a
+      >
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button
+        id="menuBtn"
+        class="menu-btn"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Open menu"
+      >
+        <span></span><span></span>
+      </button>
+    </header>
+    <div id="menu" class="menu" aria-hidden="true">
+      <a href="#about">About</a><a href="#education">Education</a
+      ><a href="#skills">Skills</a><a href="#projects">Projects</a
+      ><a href="#contact">Contact Me</a>
+    </div>
+
+    <main>
+      <section id="home" class="hero" data-stage="hero" aria-label="Entry">
+        <p class="lbl hero-top">Scene 01 — Entry</p>
+        <h1 class="hero-title" aria-label="Fahad Al Fahim">
+          <span class="hl hl1" data-hero>FAHAD</span>
+          <span class="hl hl2" data-hero>AL FAHIM</span>
+        </h1>
+        <div class="hero-meta">
+          <p class="lbl">Frontend Developer<br />/ UI &amp; Interaction</p>
+          <a href="#contact" class="cta" data-magnetic>Contact Me <b>→</b></a>
+          <p class="lbl scroll-hint">Scroll ↓</p>
+        </div>
+      </section>
+
+      <section id="about" class="sec about" data-stage="about">
+        <p class="lbl" data-fade>Scene 02 — Identity</p>
+        <h2 class="h2" data-split>Who is Fahad?</h2>
+        <div class="about-copy">
+          <p data-fade>
+            I am a student preparing for higher studies while steadily building
+            practical skills in web design, visual layout, and structured
+            documentation.
+          </p>
+          <p data-fade>
+            Beyond academics and screen time, I enjoy chess, reading books, and
+            cricket as ways to stay curious and unwind. I feel most at ease in
+            calm, focused spaces with straightforward communication, and I tend
+            to stay away from noisy distractions or careless habits.
+          </p>
+          <p data-fade>
+            I value honest progress, clear understanding, and step-by-step
+            growth rather than rushing through shortcuts or surface-level work.
+          </p>
+          <p data-fade>
+            Still learning, constantly experimenting. This site is one of those
+            experiments.
+          </p>
+        </div>
+      </section>
+
+      <section id="education" class="sec edu" data-stage="education">
+        <p class="lbl" data-fade>Scene 03 — Education</p>
+        <h2 class="h2" data-split>Timeline</h2>
+        <ol class="timeline">
+          <li class="tl-line" aria-hidden="true"><i></i></li>
+          <li data-fade>
+            <span class="yr">2023</span>
+            <div>
+              <h3>SSC</h3>
+              <p>Cantonment Board High School, Gazipur</p>
+            </div>
+          </li>
+          <li data-fade>
+            <span class="yr">2025</span>
+            <div>
+              <h3>HSC — Science</h3>
+              <p>Shahid Bulbul Government College, Pabna</p>
+            </div>
+          </li>
+          <li data-fade>
+            <span class="yr">2026</span>
+            <div>
+              <h3>
+                NSDA Level 3 — Web Design &amp; Development for Freelancing
+              </h3>
+            </div>
+          </li>
+          <li data-fade>
+            <span class="yr">IELTS</span>
+            <div>
+              <h3>IELTS Academic</h3>
+            </div>
+          </li>
+          <li data-fade>
+            <span class="yr">2026+</span>
+            <div>
+              <h3>Higher Study Preparation</h3>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="skills" class="sec skills" data-stage="skills">
+        <p class="lbl" data-fade>Scene 04 — Expertise</p>
+        <h2 class="h2" data-split>Skills<br />/ Expertise</h2>
+        <ul class="skill-list" id="skillList">
+          <li><button data-i="0">HTML5</button></li>
+          <li><button data-i="1">CSS3</button></li>
+          <li><button data-i="2">JavaScript</button></li>
+          <li><button data-i="3">Bootstrap</button></li>
+          <li><button data-i="3">Git</button></li>
+          <li><button data-i="3">GitHub</button></li>
+          <li><button data-i="4">Responsive Web Design</button></li>
+          <li><button data-i="5">Figma</button></li>
+          <li><button data-i="5">Adobe Photoshop</button></li>
+          <li><button data-i="5">MS Office</button></li>
+          <li><button data-i="6">UI/UX Design</button></li>
+          <li><button data-i="7">Frontend Development</button></li>
+        </ul>
+        <p class="skill-info lbl" id="skillInfo" aria-live="polite">
+          Hover or focus a skill
+        </p>
+      </section>
+
+      <section
+        id="projects"
+        class="projects"
+        data-stage="projects"
+        aria-label="Projects"
+      >
+        <div class="sec-head">
+          <p class="lbl">Scene 05 — Projects</p>
+          <h2 class="h2" data-split>Selected<br />Work</h2>
+        </div>
+        <article class="proj" data-i="01">
+          <div class="proj-txt">
+            <p class="lbl">Project 01</p>
+            <h3>Frontend Web Applications</h3>
+            <dl>
+              <dt class="lbl">Category</dt>
+              <dd>Frontend / Web Application</dd>
+              <dt class="lbl">Technology</dt>
+              <dd>HTML / CSS / JavaScript</dd>
+            </dl>
+            <a class="view" href="https://fahad-al-fahim.github.io/chess-interface-concept" target="_blank" data-cursor="view" title="[ADD LINK]"
+              >View Project →</a
+            >
+          </div>
+          <div class="persp">
+            <div
+              class="frame"
+              role="img"
+              aria-label="[ADD ALT TEXT] Screenshot placeholder for Frontend Web Applications"
+            >
+              <img
+                src="assets\images\Screenshot 2026-03-29 144352.png"
+                alt="University Result Portal Screenshot"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="bar"><i></i><i></i><i></i></div>
+              <div class="screen"><b></b><b></b><b></b><em>01</em></div>
+            </div>
+          </div>
+        </article>
+        <article class="proj" data-i="02">
+          <div class="proj-txt">
+            <p class="lbl">Project 02</p>
+            <h3>University Result Portal</h3>
+            <dl>
+              <dt class="lbl">Category</dt>
+              <dd>Frontend / Web Application</dd>
+              <dt class="lbl">Technology</dt>
+              <dd>HTML / CSS / JavaScript</dd>
+            </dl>
+            <a class="view" href="https://fahad-al-fahim.github.io/university-result-portal" data-cursor="view" target="_blank" title="[ADD LINK]"
+              >View Project →</a
+            >
+          </div>
+          <div class="persp">
+            <div
+              class="frame"
+              role="img"
+              aria-label="[ADD ALT TEXT] Screenshot placeholder for University Result Portal"
+            >
+              <img
+                src="assets\images\Screenshot 2026-03-29 144428.png"
+                alt="University Result Portal Screenshot"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="bar"><i></i><i></i><i></i></div>
+              <div class="screen"><b></b><b></b><b></b><em>02</em></div>
+            </div>
+          </div>
+        </article>
+        <article class="proj" data-i="03">
+          <div class="proj-txt">
+            <p class="lbl">Project 03</p>
+            <h3>Interactive Concept Designs</h3>
+            <dl>
+              <dt class="lbl">Category</dt>
+              <dd>Interaction / Concept</dd>
+              <dt class="lbl">Technology</dt>
+              <dd>HTML / CSS / JavaScript</dd>
+            </dl>
+            <a class="view" href="https://fahad-al-fahim.github.io"  target="_blank" data-cursor="view" title="[ADD LINK]"
+              >View Project →</a
+            >
+          </div>
+          <div class="persp">
+            <div
+              class="frame"
+              role="img"
+              aria-label="[ADD ALT TEXT] Screenshot placeholder for Interactive Concept Designs"
+            >
+              <img
+                src="assets\images\Screenshot 2026-03-29 154558.png"
+                alt="University Result Portal Screenshot"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="bar"><i></i><i></i><i></i></div>
+              <div class="screen"><b></b><b></b><b></b><em>03</em></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" data-i="04">
+          <div class="proj-txt">
+            <p class="lbl">Project 04</p>
+            <h3>UI/UX Concepts</h3>
+            <dl>
+              <dt class="lbl">Category</dt>
+              <dd>Design / Concept</dd>
+              <dt class="lbl">Technology</dt>
+              <dd>Figma</dd>
+            </dl>
+            <a class="view" href="#" data-cursor="view"  target="_blank" title="[ADD LINK]"
+              >View Project →</a
+            >
+          </div>
+          <div class="persp">
+            <div
+              class="frame"
+              role="img"
+              aria-label="[ADD ALT TEXT] Screenshot placeholder for UI/UX Concepts"
+            >
+              <img
+                src="assets\images\Screenshot 2026-11-30 152455.png"
+                alt="University Result Portal Screenshot"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="bar"><i></i><i></i><i></i></div>
+
+              <div class="screen"><b></b><b></b><b></b><em>04</em></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="contact" class="sec contact" data-stage="contact">
+        <p class="lbl" data-fade>Scene 06 — Connection</p>
+        <h2 class="h2 big" data-split>Let's build <br> something.</h2>
+        <address class="contact-list">
+          <p class="lbl">Pabna, Bangladesh</p>
+          <a href="tel:+8801707404775" data-magnetic>+880 1707404775</a>
+          <a href="mailto:fahadalfahim775@gmail.com" data-magnetic
+            >fahadalfahim775@gmail.com</a
+          >
+          <p class="socials">
+            <a
+              href="https://github.com/fahad-al-fahim"
+              target="_blank"
+              title="Replace with your GitHub URL"
+              >GitHub</a
+            >
+          </p>
+        </address>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>FAHAD AL FAHIM</strong>
+        <p class="lbl">Frontend Developer</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#about">About</a><a href="#education">Education</a
+        ><a href="#skills">Skills</a><a href="#projects">Projects</a
+        ><a href="#contact">Contact</a
+        ><a href="https://github.com/fahad-al-fahim" target="_blank">GitHub</a>
+      </nav>
+      <p class="lbl">© 2026</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="assets\js\three-scene.js"></script>
+    <script src="assets\js\animations.js"></script>
+    <script src="assets\js\main.js"></script>
+  </body>
+</html>
